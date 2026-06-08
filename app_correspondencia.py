@@ -244,7 +244,7 @@ class App(tk.Tk):
         canvas.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
         scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
 
-        pad = {"padx": 24, "pady": 0}
+        pad = {"padx": 24}
 
         # ── Sección 1: Archivos ──
         self._seccion("1.  ARCHIVOS DE ENTRADA", self.frame_main)
@@ -329,7 +329,7 @@ class App(tk.Tk):
 
         self.lbl_estado = tk.Label(self.frame_main, text="Listo para generar cartas.",
                                     bg=GRIS_CLARO, fg=GRIS_TEXTO, font=("Arial", 9, "italic"))
-        self.lbl_estado.pack(**pad, anchor="w")
+        self.lbl_estado.pack(**pad, pady=0, anchor="w")
 
         self.log_box = scrolledtext.ScrolledText(
             self.frame_main, height=8, font=("Consolas", 9),
